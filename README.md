@@ -11,9 +11,14 @@
 ---
 
 ## Tentang Aku
-Fokusku di **persepsi manusia berbasis kamera 3D**: mengubah rangka tubuh (skeleton) dari kamera ZED 2 menjadi informasi yang berguna, seperti tinggi badan, langkah kaki, dan arah hadap. Semua berjalan *real-time* di perangkat edge (Jetson Orin Nano).
+Mahasiswa S1 Teknik Komputer, Telkom University Surabaya. Fokusku di **persepsi manusia berbasis kamera 3D**: mengubah rangka tubuh (skeleton) dari kamera ZED 2 menjadi informasi yang berguna, seperti tinggi badan, langkah kaki, dan arah hadap. Semua berjalan *real-time* di perangkat edge (Jetson Orin Nano).
 
 ## Proyek Utama
+
+### [ss2-human-perception](https://github.com/pertiwiar/ss2-human-perception)
+Tugas Akhirku: sistem persepsi manusia dari kamera ZED 2 yang dipasang di dinding dan Jetson Orin Nano. Dari skeleton 3D (BODY_38) sistem mengenali pose, langkah, interaksi tangan-benda, jatuh, dan perpindahan ruangan. Tiap modul membandingkan aturan geometri dengan dua model ML/DL.
+
+`ZED 2` `ST-GCN` `PyTorch` `ROS 2` `Jetson Orin Nano`
 
 ### [zednav](https://github.com/pertiwiar/zednav-height-step-navigation)
 Sistem yang memperkirakan **tinggi badan otomatis** dari kamera ZED 2 (tanpa input manual), menghitung **panjang langkah** sesuai gerak kaki, lalu **memandu navigasi** ke benda tujuan.
