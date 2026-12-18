@@ -53,6 +53,7 @@ A program that detects a person's **facing direction in 8 directions**, with **s
 
 ## Contact
 Email: [pertiwisarnoldus@gmail.com](mailto:pertiwisarnoldus@gmail.com)  
+LinkedIn: [Pertiwi Susliani Arnoldus](https://www.linkedin.com/in/pertiwi-susliani-arnoldus)  
 GitHub: [@pertiwiar](https://github.com/pertiwiar)
 
 <div align="center">

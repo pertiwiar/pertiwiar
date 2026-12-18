@@ -53,6 +53,7 @@ Program yang mendeteksi **arah hadap orang dalam 8 arah**, lengkap dengan **visu
 
 ## Kontak
 Email: [pertiwisarnoldus@gmail.com](mailto:pertiwisarnoldus@gmail.com)  
+LinkedIn: [Pertiwi Susliani Arnoldus](https://www.linkedin.com/in/pertiwi-susliani-arnoldus)  
 GitHub: [@pertiwiar](https://github.com/pertiwiar)
 
 <div align="center">
