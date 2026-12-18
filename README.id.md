@@ -52,7 +52,8 @@ Program yang mendeteksi **arah hadap orang dalam 8 arah**, lengkap dengan **visu
 - **Embedded:** deployment real-time di NVIDIA Jetson
 
 ## Kontak
-Hubungi lewat GitHub: [@pertiwiar](https://github.com/pertiwiar)
+Email: [pertiwisarnoldus@gmail.com](mailto:pertiwisarnoldus@gmail.com)  
+GitHub: [@pertiwiar](https://github.com/pertiwiar)
 
 <div align="center">
 

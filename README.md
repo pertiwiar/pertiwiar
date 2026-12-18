@@ -52,7 +52,8 @@ A program that detects a person's **facing direction in 8 directions**, with **s
 - **Embedded:** real-time deployment on NVIDIA Jetson
 
 ## Contact
-Reach me on GitHub: [@pertiwiar](https://github.com/pertiwiar)
+Email: [pertiwisarnoldus@gmail.com](mailto:pertiwisarnoldus@gmail.com)  
+GitHub: [@pertiwiar](https://github.com/pertiwiar)
 
 <div align="center">
 
