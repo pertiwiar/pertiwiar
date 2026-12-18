@@ -18,6 +18,8 @@ Mahasiswa S1 Teknik Komputer, Telkom University Surabaya. Fokusku di **persepsi 
 ### [ss2-human-perception](https://github.com/pertiwiar/ss2-human-perception)
 Tugas Akhirku: sistem persepsi manusia dari kamera ZED 2 yang dipasang di dinding dan Jetson Orin Nano. Dari skeleton 3D (BODY_38) sistem mengenali pose, langkah, interaksi tangan-benda, jatuh, dan perpindahan ruangan. Tiap modul membandingkan aturan geometri dengan dua model ML/DL.
 
+[Halaman proyek](https://pertiwiar.github.io/daily-activity-hoi/)
+
 `ZED 2` `ST-GCN` `PyTorch` `ROS 2` `Jetson Orin Nano`
 
 ### [zednav](https://github.com/pertiwiar/zednav-height-step-navigation)
