@@ -1,8 +1,14 @@
+<div align="right">
+
+**English** | [Bahasa Indonesia](README.id.md)
+
+</div>
+
 <div align="center">
 
-# Hai, aku Pertiwi Susliani Arnoldus
+# Hi, I'm Pertiwi Susliani Arnoldus
 
-**Computer Vision & Embedded AI** · Persepsi manusia dengan kamera stereo di Jetson
+**Computer Vision & Embedded AI** · Human perception with a stereo camera on Jetson
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&width=520&lines=Computer+Vision+%7C+Pose+Estimation;ZED+2+%2B+Jetson+Orin+Nano;Python+%C2%B7+PyTorch+%C2%B7+CUDA" alt="typing" />
 
@@ -10,25 +16,25 @@
 
 ---
 
-## Tentang Aku
-Mahasiswa S1 Teknik Komputer, Telkom University Surabaya. Fokusku di **persepsi manusia berbasis kamera 3D**: mengubah rangka tubuh (skeleton) dari kamera ZED 2 menjadi informasi yang berguna, seperti tinggi badan, langkah kaki, dan arah hadap. Semua berjalan *real-time* di perangkat edge (Jetson Orin Nano).
+## About Me
+Undergraduate student in Computer Engineering at Telkom University Surabaya. I focus on **human perception from a 3D camera**: turning the body skeleton from a ZED 2 camera into useful information such as height, step length, and facing direction. Everything runs in *real time* on an edge device (Jetson Orin Nano).
 
-## Proyek Utama
+## Featured Projects
 
 ### [ss2-human-perception](https://github.com/pertiwiar/ss2-human-perception)
-Tugas Akhirku: sistem persepsi manusia dari kamera ZED 2 yang dipasang di dinding dan Jetson Orin Nano. Dari skeleton 3D (BODY_38) sistem mengenali pose, langkah, interaksi tangan-benda, jatuh, dan perpindahan ruangan. Tiap modul membandingkan aturan geometri dengan dua model ML/DL.
+My undergraduate thesis: a human perception system using a wall-mounted ZED 2 camera and a Jetson Orin Nano. From the 3D skeleton (BODY_38) it recognizes posture, steps, hand-object interaction, falls, and room transitions. Each module compares a geometric rule with two ML/DL models.
 
-[Halaman proyek](https://pertiwiar.github.io/daily-activity-hoi/)
+[Project page](https://pertiwiar.github.io/daily-activity-hoi/)
 
 `ZED 2` `ST-GCN` `PyTorch` `ROS 2` `Jetson Orin Nano`
 
 ### [zednav](https://github.com/pertiwiar/zednav-height-step-navigation)
-Sistem yang memperkirakan **tinggi badan otomatis** dari kamera ZED 2 (tanpa input manual), menghitung **panjang langkah** sesuai gerak kaki, lalu **memandu navigasi** ke benda tujuan.
+A system that **estimates body height automatically** from a ZED 2 camera (no manual input), computes **step length** from leg movement, and **guides navigation** to a target object.
 
 `ZED 2` `Body Tracking` `Python` `Jetson Orin Nano`
 
 ### [Human Orientation](https://github.com/pertiwiar/human-orientation)
-Program yang mendeteksi **arah hadap orang dalam 8 arah**, lengkap dengan **visualisasi kerangka tubuh**.
+A program that detects a person's **facing direction in 8 directions**, with **skeleton visualization**.
 
 `ZED 2` `Skeleton` `Python` `Real-time`
 
@@ -41,12 +47,12 @@ Program yang mendeteksi **arah hadap orang dalam 8 arah**, lengkap dengan **visu
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-- **Computer vision:** pose/skeleton estimation, kamera stereo & depth, kalibrasi
-- **Machine learning:** klasifikasi sekuens skeleton, perbandingan metode berbasis aturan vs ML/DL
-- **Embedded:** deployment real-time di NVIDIA Jetson
+- **Computer vision:** pose/skeleton estimation, stereo camera & depth, calibration
+- **Machine learning:** skeleton sequence classification, rule-based vs ML/DL comparison
+- **Embedded:** real-time deployment on NVIDIA Jetson
 
-## Kontak
-Hubungi lewat GitHub: [@pertiwiar](https://github.com/pertiwiar)
+## Contact
+Reach me on GitHub: [@pertiwiar](https://github.com/pertiwiar)
 
 <div align="center">
 
